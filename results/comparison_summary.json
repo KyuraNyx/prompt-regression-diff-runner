@@ -1,0 +1,45 @@
+{
+  "provider": "offline",
+  "versions": {
+    "v1_baseline": {
+      "total_cases": 18,
+      "passed_cases": 5,
+      "accuracy_pct": 27.78,
+      "json_valid_pct": 0.0,
+      "avg_latency_ms": 0.004,
+      "avg_est_tokens": 77.4
+    },
+    "v2_strict_grounding": {
+      "total_cases": 18,
+      "passed_cases": 13,
+      "accuracy_pct": 72.22,
+      "json_valid_pct": 0.0,
+      "avg_latency_ms": 0.008,
+      "avg_est_tokens": 160.2
+    },
+    "v3_few_shot_guardrails": {
+      "total_cases": 18,
+      "passed_cases": 18,
+      "accuracy_pct": 100.0,
+      "json_valid_pct": 100.0,
+      "avg_latency_ms": 0.005,
+      "avg_est_tokens": 241.4
+    }
+  },
+  "diffs": {
+    "v1_to_v2": {
+      "IMPROVED": 9,
+      "UNCHANGED_PASS": 4,
+      "UNCHANGED_FAIL": 4,
+      "REGRESSED": 1
+    },
+    "v1_to_v3": {
+      "IMPROVED": 13,
+      "UNCHANGED_PASS": 5
+    },
+    "v2_to_v3": {
+      "UNCHANGED_PASS": 13,
+      "IMPROVED": 5
+    }
+  }
+}
